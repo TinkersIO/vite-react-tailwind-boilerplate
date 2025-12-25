@@ -1,0 +1,4 @@
+{
+  "*.{js,jsx,ts,tsx}": ["npx eslint --fix", "npx prettier --write"],
+  "*.{json,md}": ["npx prettier --write"]
+}
